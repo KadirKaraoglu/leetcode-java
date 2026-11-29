@@ -4,5 +4,6 @@ NeetCode 150 roadmap'ini Java ile çözüyorum. Her soru için ilk çözümüm (
 
 | Tarih | Soru | Konu | Durum | Kalıp |
 | --- | --- | --- | --- | --- |
+| 2026-11-28 | [1431. Kids With the Greatest Number of Candies](01-arrays-hashing/1431-kids-with-the-greatest-number-of-candies) | Arrays & Hashing | Kendim çözdüm | İki geçiş: önce max bul, sonra her elemanı onunla karşılaştır |
 | 2026-11-28 | [1071. Greatest Common Divisor of Strings](17-math-geometry/1071-greatest-common-divisor-of-strings) | Math & Geometry | İpucuyla çözdüm | s1+s2 == s2+s1 ise ortak parça var, uzunluğu gcd(n, m) |
 | 2026-11-28 | [1768. Merge Strings Alternately](02-two-pointers/1768-merge-strings-alternately) | Two Pointers | Kendim çözdüm | İki diziyi aynı anda gez, biri bitince kalanı ekle |
