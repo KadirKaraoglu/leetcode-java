@@ -4,6 +4,7 @@ NeetCode 150 roadmap'ini Java ile çözüyorum. Her soru için ilk çözümüm (
 
 | Tarih | Soru | Konu | Durum | Kalıp |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | [345. Reverse Vowels of a String](02-two-pointers/345-reverse-vowels-of-a-string) | Two Pointers | İpucuyla çözdüm | İki uçtan gel; sesli bulan bekler, bulamayan ilerler; ikisi de sesliyse takas |
 | 2026-11-28 | [605. Can Place Flowers](15-greedy/605-can-place-flowers) | Greedy | İpucuyla çözdüm | Soldan sağa git, saksı ve iki komşusu boşsa hemen dik ve işaretle |
 | 2026-11-28 | [1431. Kids With the Greatest Number of Candies](01-arrays-hashing/1431-kids-with-the-greatest-number-of-candies) | Arrays & Hashing | Kendim çözdüm | İki geçiş: önce max bul, sonra her elemanı onunla karşılaştır |
 | 2026-11-28 | [1071. Greatest Common Divisor of Strings](17-math-geometry/1071-greatest-common-divisor-of-strings) | Math & Geometry | İpucuyla çözdüm | s1+s2 == s2+s1 ise ortak parça var, uzunluğu gcd(n, m) |
