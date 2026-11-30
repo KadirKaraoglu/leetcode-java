@@ -4,6 +4,7 @@ NeetCode 150 roadmap'ini Java ile çözüyorum. Her soru için ilk çözümüm (
 
 | Tarih | Soru | Konu | Durum | Kalıp |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | [334. Increasing Triplet Subsequence](15-greedy/334-increasing-triplet-subsequence) | Greedy | İpucuyla çözdüm | İki aday tut (en küçük, önünde küçüğü olan en küçük); ikisinden de büyük gelen üçlüyü tamamlar |
 | 2026-11-29 | [238. Product of Array Except Self](01-arrays-hashing/238-product-of-array-except-self) | Arrays & Hashing | Birlikte çözdük | i hariç çarpım = sol çarpım × sağ çarpım; solu soldan sağa, sağı sağdan sola biriktir |
 | 2026-11-29 | [151. Reverse Words in a String](01-arrays-hashing/151-reverse-words-in-a-string) | Arrays & Strings | Kendim çözdüm | Sondan gez; boşlukları atla, kelimenin sonunu işaretle, başına kadar geri git, StringBuilder'a ekle |
 | 2026-11-29 | [345. Reverse Vowels of a String](02-two-pointers/345-reverse-vowels-of-a-string) | Two Pointers | İpucuyla çözdüm | İki uçtan gel; sesli bulan bekler, bulamayan ilerler; ikisi de sesliyse takas |
